@@ -1,0 +1,12 @@
+/* Selectors track Firefox's internal chrome markup and can break between releases. */
+
+#firefox-view-button,
+#alltabs-button,
+#fxa-toolbar-menu-button,
+#import-button {
+  display: none !important;
+}
+
+#TabsToolbar .toolbarbutton-1 {
+  padding-inline: 0 !important;
+}
