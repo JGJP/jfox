@@ -4,6 +4,7 @@ URL = https://archive.mozilla.org/pub/firefox/releases/$(VERSION)/source/firefox
 TARBALL = build/firefox-$(VERSION).source.tar.xz
 SRC = build/firefox-$(VERSION)
 GNUPGHOME = $(CURDIR)/build/gnupg
+APP = $(CURDIR)/$(SRC)/obj-jfox/dist/jfox.app
 
 .PHONY: fetch dir bootstrap build run package clean
 
@@ -31,7 +32,7 @@ build:
 	cd $(SRC) && ./mach build
 
 run:
-	cd $(SRC) && ./mach run
+	open "$(APP)"
 
 package:
 	cd $(SRC) && ./mach package
