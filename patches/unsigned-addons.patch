@@ -1,0 +1,11 @@
+--- a/toolkit/modules/AppConstants.sys.mjs
++++ b/toolkit/modules/AppConstants.sys.mjs
+@@ -141,7 +141,7 @@
+ 
+   MOZ_PLACES: @MOZ_PLACES_BOOL@,
+ 
+-  MOZ_REQUIRE_SIGNING: @MOZ_REQUIRE_SIGNING_BOOL@,
++  MOZ_REQUIRE_SIGNING: false,
+ 
+   MOZ_UNSIGNED_APP_SCOPE: @MOZ_UNSIGNED_APP_SCOPE_BOOL@,
+ 

@@ -23,6 +23,7 @@ Current base: Firefox 162.0.
 | Patch | Effect |
 | --- | --- |
 | `profile-dir.patch` | Sets `MOZ_APP_PROFILE=jfox`, so profiles live in `~/Library/Application Support/jfox`, not Firefox's. Without it, jfox would share profiles with an installed Firefox. |
+| `unsigned-addons.patch` | Hard-codes `AppConstants.MOZ_REQUIRE_SIGNING` to false, so `xpinstall.signatures.required=false` works and unsigned extensions load, as in Dev Edition. It patches JS rather than setting `MOZ_REQUIRE_SIGNING=` in mozconfig, because that define is in `mozilla-config.h` and changing it triggers a near-full rebuild. |
 
 ### Tree changes (`scripts/prepare.sh`)
 
